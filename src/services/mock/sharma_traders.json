@@ -1,0 +1,84 @@
+{
+  "business": {
+    "id": "BIZ002",
+    "name": "Sharma Traders",
+    "gstin": "07AADCS5678P1ZQ",
+    "pan": "AADCS5678P",
+    "type": "Proprietorship",
+    "sector": "General Trade",
+    "vintage_years": 3,
+    "city": "Delhi",
+    "loan_amount_requested": 2500000
+  },
+  "gst": {
+    "status": "ACTIVE",
+    "filing_history": [
+      { "period": "2024-01", "filed": true, "days_late": 0 },
+      { "period": "2024-02", "filed": true, "days_late": 0 },
+      { "period": "2024-03", "filed": true, "days_late": 0 },
+      { "period": "2024-04", "filed": true, "days_late": 0 },
+      { "period": "2024-05", "filed": true, "days_late": 0 },
+      { "period": "2024-06", "filed": true, "days_late": 0 },
+      { "period": "2024-07", "filed": true, "days_late": 0 },
+      { "period": "2024-08", "filed": true, "days_late": 0 },
+      { "period": "2024-09", "filed": true, "days_late": 0 },
+      { "period": "2024-10", "filed": true, "days_late": 0 },
+      { "period": "2024-11", "filed": true, "days_late": 0 },
+      { "period": "2024-12", "filed": true, "days_late": 0 }
+    ],
+    "monthly_turnover": [
+      { "month": "2024-01", "sales": 210000, "purchases": 155000 },
+      { "month": "2024-02", "sales": 225000, "purchases": 162000 },
+      { "month": "2024-03", "sales": 218000, "purchases": 158000 },
+      { "month": "2024-04", "sales": 230000, "purchases": 167000 },
+      { "month": "2024-05", "sales": 220000, "purchases": 160000 },
+      { "month": "2024-06", "sales": 235000, "purchases": 170000 },
+      { "month": "2024-07", "sales": 890000, "purchases": 610000 },
+      { "month": "2024-08", "sales": 1240000, "purchases": 890000 },
+      { "month": "2024-09", "sales": 1380000, "purchases": 940000 },
+      { "month": "2024-10", "sales": 1520000, "purchases": 1050000 },
+      { "month": "2024-11", "sales": 1650000, "purchases": 1120000 },
+      { "month": "2024-12", "sales": 1780000, "purchases": 1210000 }
+    ]
+  },
+  "bank": {
+    "account_number": "XXXX8832",
+    "bank_name": "SBI",
+    "monthly_transactions": [
+      { "month": "2024-01", "credits": 820000, "debits": 780000, "bounces": 0, "closing_balance": 95000 },
+      { "month": "2024-02", "credits": 870000, "debits": 835000, "bounces": 1, "closing_balance": 130000 },
+      { "month": "2024-03", "credits": 790000, "debits": 760000, "bounces": 0, "closing_balance": 160000 },
+      { "month": "2024-04", "credits": 910000, "debits": 875000, "bounces": 2, "closing_balance": 195000 },
+      { "month": "2024-05", "credits": 850000, "debits": 820000, "bounces": 1, "closing_balance": 225000 },
+      { "month": "2024-06", "credits": 880000, "debits": 845000, "bounces": 0, "closing_balance": 260000 },
+      { "month": "2024-07", "credits": 940000, "debits": 905000, "bounces": 1, "closing_balance": 295000 },
+      { "month": "2024-08", "credits": 870000, "debits": 838000, "bounces": 3, "closing_balance": 327000 },
+      { "month": "2024-09", "credits": 920000, "debits": 885000, "bounces": 2, "closing_balance": 362000 },
+      { "month": "2024-10", "credits": 960000, "debits": 925000, "bounces": 1, "closing_balance": 397000 },
+      { "month": "2024-11", "credits": 990000, "debits": 952000, "bounces": 2, "closing_balance": 435000 },
+      { "month": "2024-12", "credits": 1020000, "debits": 978000, "bounces": 1, "closing_balance": 477000 }
+    ],
+    "upi_counterparties": [
+      { "name": "Rajesh Kumar Enterprises", "inflow_pct": 84.7 },
+      { "name": "Other Customers", "inflow_pct": 9.8 },
+      { "name": "Misc Receipts", "inflow_pct": 5.5 }
+    ]
+  },
+  "epfo": {
+    "registered": false,
+    "employees": 0,
+    "monthly_contributions": []
+  },
+  "credit_bureau": {
+    "cibil_available": false,
+    "score": null,
+    "existing_loans": [],
+    "total_emi_per_month": 0
+  },
+  "_fraud_flags": {
+    "note": "These flags are computed by the scoring service, not stored in raw data",
+    "round_tripping": true,
+    "gst_bank_mismatch": true,
+    "activity_spike_weeks_before_application": 26
+  }
+}

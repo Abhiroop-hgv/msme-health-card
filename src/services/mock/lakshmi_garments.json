@@ -1,0 +1,88 @@
+{
+  "business": {
+    "id": "BIZ001",
+    "name": "Lakshmi Garments",
+    "gstin": "27AABCL1234M1Z5",
+    "pan": "AABCL1234M",
+    "type": "Proprietorship",
+    "sector": "Textile & Apparel",
+    "vintage_years": 7,
+    "city": "Surat, Gujarat",
+    "loan_amount_requested": 1500000
+  },
+  "gst": {
+    "status": "ACTIVE",
+    "filing_history": [
+      { "period": "2024-01", "filed": true, "days_late": 0 },
+      { "period": "2024-02", "filed": true, "days_late": 0 },
+      { "period": "2024-03", "filed": true, "days_late": 2 },
+      { "period": "2024-04", "filed": true, "days_late": 0 },
+      { "period": "2024-05", "filed": true, "days_late": 0 },
+      { "period": "2024-06", "filed": true, "days_late": 0 },
+      { "period": "2024-07", "filed": true, "days_late": 1 },
+      { "period": "2024-08", "filed": true, "days_late": 0 },
+      { "period": "2024-09", "filed": true, "days_late": 0 },
+      { "period": "2024-10", "filed": true, "days_late": 0 },
+      { "period": "2024-11", "filed": true, "days_late": 3 },
+      { "period": "2024-12", "filed": true, "days_late": 0 }
+    ],
+    "monthly_turnover": [
+      { "month": "2024-01", "sales": 480000, "purchases": 310000 },
+      { "month": "2024-02", "sales": 510000, "purchases": 325000 },
+      { "month": "2024-03", "sales": 490000, "purchases": 315000 },
+      { "month": "2024-04", "sales": 530000, "purchases": 340000 },
+      { "month": "2024-05", "sales": 555000, "purchases": 352000 },
+      { "month": "2024-06", "sales": 520000, "purchases": 334000 },
+      { "month": "2024-07", "sales": 545000, "purchases": 348000 },
+      { "month": "2024-08", "sales": 570000, "purchases": 362000 },
+      { "month": "2024-09", "sales": 560000, "purchases": 355000 },
+      { "month": "2024-10", "sales": 595000, "purchases": 376000 },
+      { "month": "2024-11", "sales": 610000, "purchases": 387000 },
+      { "month": "2024-12", "sales": 630000, "purchases": 398000 }
+    ]
+  },
+  "bank": {
+    "account_number": "XXXX4521",
+    "bank_name": "Bank of Baroda",
+    "monthly_transactions": [
+      { "month": "2024-01", "credits": 472000, "debits": 390000, "bounces": 0, "closing_balance": 145000 },
+      { "month": "2024-02", "credits": 505000, "debits": 410000, "bounces": 0, "closing_balance": 240000 },
+      { "month": "2024-03", "credits": 488000, "debits": 398000, "bounces": 0, "closing_balance": 330000 },
+      { "month": "2024-04", "credits": 524000, "debits": 420000, "bounces": 0, "closing_balance": 434000 },
+      { "month": "2024-05", "credits": 548000, "debits": 435000, "bounces": 1, "closing_balance": 547000 },
+      { "month": "2024-06", "credits": 515000, "debits": 415000, "bounces": 0, "closing_balance": 647000 },
+      { "month": "2024-07", "credits": 538000, "debits": 430000, "bounces": 0, "closing_balance": 755000 },
+      { "month": "2024-08", "credits": 562000, "debits": 448000, "bounces": 0, "closing_balance": 869000 },
+      { "month": "2024-09", "credits": 553000, "debits": 442000, "bounces": 0, "closing_balance": 980000 },
+      { "month": "2024-10", "credits": 588000, "debits": 460000, "bounces": 0, "closing_balance": 1108000 },
+      { "month": "2024-11", "credits": 604000, "debits": 475000, "bounces": 0, "closing_balance": 1237000 },
+      { "month": "2024-12", "credits": 622000, "debits": 488000, "bounces": 0, "closing_balance": 1371000 }
+    ],
+    "upi_counterparties": [
+      { "name": "Textile Suppliers Pvt Ltd", "inflow_pct": 18.2 },
+      { "name": "Retail Customers (aggregated)", "inflow_pct": 42.5 },
+      { "name": "Wholesale Buyers", "inflow_pct": 24.1 },
+      { "name": "Others", "inflow_pct": 15.2 }
+    ]
+  },
+  "epfo": {
+    "registered": true,
+    "employees": 14,
+    "monthly_contributions": [
+      { "month": "2024-01", "amount": 32000, "filed_on_time": true },
+      { "month": "2024-02", "amount": 32000, "filed_on_time": true },
+      { "month": "2024-03", "amount": 33500, "filed_on_time": true },
+      { "month": "2024-04", "amount": 33500, "filed_on_time": true },
+      { "month": "2024-05", "amount": 35000, "filed_on_time": true },
+      { "month": "2024-06", "amount": 35000, "filed_on_time": true }
+    ]
+  },
+  "credit_bureau": {
+    "cibil_available": true,
+    "score": 724,
+    "existing_loans": [
+      { "type": "Business Loan", "outstanding": 320000, "emi": 12500, "dpd": 0 }
+    ],
+    "total_emi_per_month": 12500
+  }
+}
